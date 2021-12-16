@@ -12,5 +12,8 @@ for (LookupTableEntry entry : lookupTable.getEntries()) {
     else if (entry.getAlternativeNames.contains(searchTerm)) {
         foundEntries.add(entry);
     }
+    else if (entry.getTags.contains(searchTerm)) {
+        foundEntries.add(entry);
+    }
 }
 ```
