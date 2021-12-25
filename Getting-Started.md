@@ -1,3 +1,4 @@
+## Adding a repository
 To be able to work with manifests, you first have to instantiate a repository containing them. In the API, you can do this via the `ManifestRepository` class and its implementation:
 ```java
 ManifestRepository repo
