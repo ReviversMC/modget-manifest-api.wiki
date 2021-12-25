@@ -5,9 +5,9 @@ ManifestRepository repo
         = new ManifestRepositoryImpl(0, "https://raw.githubusercontent.com/ReviversMC/modget-manifests");
 ```
 
-As you can see, each `ManifestRepositoryImpl` has to have an ID (should be unique) and a URL leading to the parent folder of your repository.#
+As you can see, each `ManifestRepositoryImpl` has to have an ID (should be unique) and a URL leading to the parent folder of your repository.
 
-
+<br><br>
 
 ## Reading the lookup table
 It's mandatory for each Modget manifest repository to have a lookup table in its root directory. You can download it via the `LookupTableDownloader` class:
@@ -21,7 +21,7 @@ LookupTable lookuptable = repo.getOrDownloadLookupTable();
 ```
 This method downloads the lookup table if not already done, and returns the downloaded one otherwise.
 
-
+<br><br>
 
 ## Working with the lookup table
 Once you have the lookup table, you can already do basic workflows like searching for mods. Each lookup table is comprised of multiple `LookupTableEntries`, which contain basic metadata like the mod's `id`, `alternativeNames`, the associated `tags` and a list of available `packages`.
